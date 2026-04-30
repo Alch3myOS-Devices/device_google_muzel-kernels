@@ -1,0 +1,4 @@
+extra/private/google-modules/iommu/arm-smmu-v3/drivers/iommu/arm/arm-smmu-v3/arm_smmu_v3.ko
+extra/private/google-modules/iommu/arm-smmu-v3/drivers/iommu/arm/arm-smmu-v3/arm_smmu_v3_kvm.ko
+extra/private/google-modules/iommu/arm-smmu-v3/drivers/iommu/io-pgtable-pixel.ko
+extra/private/google-modules/iommu/arm-smmu-v3/drivers/iommu/acfw-debug.ko
